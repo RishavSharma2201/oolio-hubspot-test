@@ -1,0 +1,39 @@
+<section class="photo_carousel">
+  <div class="content_wrapper">
+    <div class="section_title">
+      {{ module.content.section_title }}
+    </div>
+    <div class="carousel_container">
+      {% for item in module.content.slide_content_group %}
+      <div class="slide_container">
+        <div class="single_slide">
+          {% if item.slide_image.src %}
+          <div class="slide_image">
+            {% set sizeAttrs = 'width="{{ item.slide_image.width|escape_attr }}" height="{{ item.slide_image.height|escape_attr }}"' %}
+            {% if item.slide_image.size_type == 'auto' %}
+            {% set sizeAttrs = 'width="{{ item.slide_image.width|escape_attr }}" height="{{ item.slide_image.height|escape_attr }}" style="max-width: 100%; height: auto;"' %}
+            {% elif item.slide_image.size_type == 'auto_custom_max' %}
+            {% set sizeAttrs = 'width="{{ item.slide_image.max_width|escape_attr }}" height="{{ item.slide_image.max_height|escape_attr }}" style="max-width: 100%; height: auto;"' %}
+            {% endif %}
+            {% set loadingAttr = item.slide_image.loading != 'disabled' ? 'loading="{{ item.slide_image.loading|escape_attr }}"' : '' %}
+            <img src="{{ item.slide_image.src|escape_url }}" alt="{{ item.slide_image.alt|escape_attr }}" {{ loadingAttr }} {{ sizeAttrs }}> 
+          </div>
+          {% endif %}
+          <div class="slide_content">
+            {% if item.slide_content %}  
+            <div class="slide_title">
+              <h3>{{ item.slide_title }}</h3>
+            </div>
+            {% endif %} 
+            {% if item.slide_content %} 
+            <div class="slide_description">
+              {{ item.slide_content }} 
+            </div>
+            {% endif %} 
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

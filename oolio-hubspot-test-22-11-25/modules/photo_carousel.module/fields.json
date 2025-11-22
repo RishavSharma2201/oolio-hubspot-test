@@ -1,0 +1,215 @@
+[ {
+  "id" : "5edda351-799a-e753-0fa5-1c5bf33f9ab6",
+  "name" : "content",
+  "label" : "Content",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "8670a0ae-8ff3-38b2-75fc-59417edd9604",
+    "name" : "section_title",
+    "label" : "Section Title",
+    "required" : false,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<h2>Photo Carousel</h2>"
+  }, {
+    "id" : "03b9ed02-dddc-2f49-7f2a-adbf50931841",
+    "name" : "slide_content_group",
+    "label" : "Slide Content Group",
+    "required" : false,
+    "locked" : false,
+    "occurrence" : {
+      "min" : null,
+      "max" : null,
+      "sorting_label_field" : "c827a85f-933f-52e8-10dc-57d9af6a47e4",
+      "default" : 5
+    },
+    "children" : [ {
+      "id" : "669336ed-946f-08f2-1d30-f8a887bd5366",
+      "name" : "slide_image",
+      "label" : "Slide Image",
+      "required" : false,
+      "locked" : false,
+      "responsive" : true,
+      "resizable" : true,
+      "show_loading" : false,
+      "type" : "image",
+      "display_width" : null,
+      "default" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      }
+    }, {
+      "id" : "2537849c-169d-1fba-8af8-6b0387fa1e4c",
+      "name" : "slide_title",
+      "label" : "Slide Title",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : "Slide 1"
+    }, {
+      "id" : "c827a85f-933f-52e8-10dc-57d9af6a47e4",
+      "name" : "slide_content",
+      "label" : "Slide Content",
+      "required" : false,
+      "locked" : false,
+      "type" : "richtext",
+      "display_width" : null,
+      "default" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>"
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : [ {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    } ]
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "section_title" : "<h2>Photo Carousel</h2>",
+    "slide_content_group" : [ {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    }, {
+      "slide_image" : {
+        "size_type" : "auto",
+        "src" : "https://244436064.fs1.hubspotusercontent-na2.net/hubfs/244436064/Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2.jpg",
+        "alt" : "Leonardo_Phoenix_a_bustling_marketplace_filled_with_livestock_2",
+        "loading" : "lazy",
+        "width" : 992,
+        "height" : 1248,
+        "max_width" : 992,
+        "max_height" : 1248
+      },
+      "slide_content" : "<p><strong>Lorem Ipsum</strong><span>&nbsp;is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</span></p>",
+      "slide_title" : "Slide 1"
+    } ]
+  }
+} ]
